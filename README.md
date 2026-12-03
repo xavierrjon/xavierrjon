@@ -1,6 +1,6 @@
 ![Gif - Capa Johnny Xavier](assets/johnny-xavier-video.gif)
 
-Estudante de Engenharia de Software na UFAM, atualmente no 6º período, com foco em desenvolvimento Frontend. Possuo experiência prévia com design gráfico, o que fortalece meu interesse por UI/UX e pela criação de interfaces centradas no usuário. Atualmente, participo do programa de capacitação em desenvolvimento web fullstack chamado WebAcademy (IComp/UFAM em parceria com a Motorola).
+Estudante de Engenharia de Software (UFAM), atualmente no 6º período, e desenvolvedor Full Stack com background em design gráfico. Busco desenvolver soluções que tenham o usuário como centro de cada projeto, unindo tecnologia, criatividade e foco na experiência do usuário.
 
 ---
 
